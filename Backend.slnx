@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PortfolioBackend.UnitTests/PortfolioBackend.UnitTests.csproj" />
+  <Project Path="PortfolioBackend/PortfolioBackend.csproj" />
+</Solution>

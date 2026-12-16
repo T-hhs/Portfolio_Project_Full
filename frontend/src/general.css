@@ -1,0 +1,75 @@
+header {
+  text-align: center;
+}
+
+nav {
+    background: #632b6e;
+}
+
+.navButton {
+    width: 100px;
+    height: 50px;
+    border-radius: 25px;
+    margin: 25px;
+}
+
+
+@media (width<=785px) {
+    .navButton {
+    margin: 5px;
+}
+}
+
+.projImg {
+    width: 400px;
+    height: auto;
+}
+
+.projectArticle {
+    margin-bottom: 100px;
+}
+
+.blogsList {
+    display: flex;
+}
+
+.blog {
+    width: 200px;
+    height: 400px;
+    margin: 20px;
+    border: 2px solid black;
+}
+
+@media (width<=530px) {
+    .blogsList {
+    display: grid;
+}
+}
+
+.blog * {
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+main {
+    margin-left: 5%;
+}
+
+footer {
+    position : fixed;
+    bottom : 0;
+    height : 50px;
+    width: -webkit-fill-available;
+
+    
+    background: #adadad;
+}
+
+footer * {
+    margin: 10px;
+}
+
+.searchBar {
+    display: flex;
+    margin-top: 10px;
+}
